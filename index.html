@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f5ee"><title>Home — Thread &amp; Field</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head><body data-page="index">
+<svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5L4 8Zm4 1V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+</svg>
+<div class="announcement">Complimentary shipping on orders $100+ <span>·</span> Clothing store demo</div>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html" aria-label="Thread and Field home">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 10h20M16 10v21M19 31V15h14M19 23h11"/></svg></span>
+    <span>Thread <i>&amp;</i> Field</span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="kids.html">Kids</a><a href="login.html">Login</a><a href="cart.html" class="cart-link"><svg class="icon" aria-hidden="true"><use href="#bag"/></svg><span>Cart</span><b id="cart-count">0</b></a></nav>
+</div></header>
+<main id="main-content">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy"><div class="eyebrow"><span></span> Collection 01 / Everyday</div>
+    <h1 id="hero-title">Clothes for <em>everyday living.</em></h1>
+    <p>Thoughtful layers, easy fits, and versatile pieces for the whole family.</p>
+    <a class="primary" href="#collections">Explore collections <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="hero-art"><img src="assets/hero.svg" alt="Illustration of an olive utility jacket in a warm studio setting">
+    <span>Thread &amp; Field / Collection 01</span></div>
+</section>
+<section class="section" id="collections"><div class="section-heading">
+  <div><div class="eyebrow"><span></span> Shop by collection</div><h2>Find your fit</h2></div>
+</div><div class="collection-tiles">
+  <a class="collection-tile" href="men.html"><img src="assets/men-jacket.svg" alt=""><div><strong>Men</strong><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></div></a>
+  <a class="collection-tile" href="women.html"><img src="assets/women-knit.svg" alt=""><div><strong>Women</strong><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></div></a>
+  <a class="collection-tile" href="kids.html"><img src="assets/kids-hoodie.svg" alt=""><div><strong>Kids</strong><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></div></a>
+</div></section>
+<section class="section" aria-labelledby="featured-title"><div class="section-heading">
+  <div><div class="eyebrow"><span></span> Selected pieces</div><h2 id="featured-title">Featured clothing</h2></div>
+</div><div class="product-grid" id="product-grid"></div></section></main>
+<footer class="site-footer"><a class="footer-brand" href="index.html">Thread &amp; Field</a>
+<span>Everyday clothing · Demo storefront</span><a href="index.html">Back to home ↑</a></footer>
+<dialog id="product-dialog" class="product-dialog" aria-labelledby="detail-title">
+<button type="button" class="close-button" id="detail-close" aria-label="Close product details"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+<div id="detail-content"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="notice">Enable JavaScript to browse products and use the cart.</p></noscript>
+</body></html>
